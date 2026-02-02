@@ -1,7 +1,13 @@
 const questions = [
     { question: "What is 2 + 2?", options: ["3", "4", "5"], correct: 1 },
     { question: "The Earth is flat.", options: ["True", "False"], correct: 1 },
-    { question: "A train running at 60 km/h crosses a pole in 9 seconds. What is the length of the train?", options: ["120 m", "150 m", "180 m"], correct: 1 }
+    { question: "A train running at 60 km/h crosses a pole in 9 seconds. What is the length of the train?", options: ["120 m", "150 m", "180 m"], correct: 1 },
+    { question:  "A train covers a distance of 360 m in 18 seconds. What is the speed of the train?", options: ["60km/hr", "80km/hr", "72km/hr"], correct: 2},
+    {question: "Two trains start from points A and B at the same time and move towards each other. The first train takes 4 hours to reach point B, while the second train takes 6 hours to reach point A. What is the ratio of their speeds?", options: ["2 : 3", "3 : 2", "4 : 6"], correct: 1},
+    {question: "A train of length 180 m passes a signal post in 9 seconds. What is the speed of the train?", options: ["60 km/hr", "72 km/hr", "80 km/hr"], correct: 1},
+    {question: "Two trains of lengths 160 m and 240 m are moving in opposite directions at speeds 40 km/hr and 50 km/hr respectively. Find the time taken by the trains to cross each other.", options: ["12 s", "14 s", "16 s", "18 s"], correct: 2}
+
+
 
 
     
@@ -83,3 +89,4 @@ function saveStudentResult() {
 }
 
 loadQuestion();
+
